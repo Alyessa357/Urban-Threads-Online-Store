@@ -5,6 +5,7 @@ import { showToast } from "./toast.js";
 
 const cartContainer = document.getElementById("cartContainer");
 const cartTotal = document.getElementById("cartTotal");
+const emptyCart = document.getElementById("emptyCart");
 
 
 // READ CART ITEMS
@@ -23,6 +24,16 @@ async function loadCart(userId) {
   let total = 0;
 
   const querySnapshot = await getDocs(collection(db, "users", userId, "cart"));
+
+  // Empty cart state
+  if (querySnapshot.empty) {
+    emptyCart.classList.remove("hidden");
+    cartItemsContainer.innerHTML = "";
+    cartTotal.textContent = "";
+    return;
+  } else {
+    emptyCart.classList.add("hidden");
+  }
 
   querySnapshot.forEach((firebaseDoc) => {
     const item = firebaseDoc.data();
