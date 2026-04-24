@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads | Shop</title>
+
+    <link rel="icon" href="assets/favicon.jpg">
+
+    <!-- MATERIAL ICONS -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR SECTION -->
+    <header class="navbar">
+
+      <!-- Logo -->
+      <div class="logo">
+        <a href="index.html">Urban Threads</a>
+      </div>
+
+      <!-- Navigation links -->
+      <nav>
+        
+        <!-- Home -->
+        <a href="index.html">
+          <span class="nav-text">Home</span>
+          <i class="material-icons nav-icon">home</i>
+        </a>
+
+        <!-- User email will appear here -->
+        <span id="userEmail"></span>
+
+        <!-- Logout hidden by default -->
+        <a href="#" id="logoutBtn" class="hidden">
+          <span class="nav-text">Logout</span>
+          <i class="material-icons nav-icon">lock_open</i>
+        </a>
+
+        <!-- Cart -->
+        <a href="cart.html" id="cartLink">
+          <span class="nav-text">Cart (<span id="cartCount">0</span>)</span>
+          <i class="material-icons nav-icon">shopping_cart</i>
+        </a>
+        
+      </nav>
+
+    </header>
+
+
+    <!-- SHOP TITLE-->
+    <section class="shop-header">
+
+      <!-- Dark overlay effect on background image -->
+      <div class="overlay"></div>
+
+      <h1>Our Collection</h1>
+      <p>Luxury streetwear for the modern generation</p>
+
+    </section>
+
+
+    <!-- SEARCH BAR -->
+    <section class="search-section">
+
+      <input type="text" id="searchInput" placeholder="Search products...">
+
+    </section>
+
+
+    <!-- CATEGORY FILTERS -->
+    <section class="filters">
+
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Hoodies">Hoodies</button>
+      <button class="filter-btn" data-category="T-shirts">T-Shirts</button>
+      <button class="filter-btn" data-category="Sneakers">Sneakers</button>
+      <button class="filter-btn" data-category="Accessories">Accessories</button>
+
+    </section>
+
+
+    <!-- PRODUCTS CONTAINER -->
+    <section id="productsContainer" class="products-grid">
+
+      <!-- Products from Firestore will appear here -->
+
+    </section>
+
+
+    <!-- PRODUCT MODAL -->
+    <div id="productModal" class="product-modal hidden">
+      <div class="product-modal-content">
+
+        <span id="closeProductModal">&times;</span>
+
+        <img id="modalImage" src="" alt="Product">
+
+        <div class="modal-product-info">
+          <h2 id="modalName"></h2>
+          <p id="modalDescription"></p>
+          <div id="modalPrice" class="modal-price"></div>
+
+          <button id="modalAddToCart" class="modal-cart-btn">Add to Cart</button>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- TOAST NOTIFICATION CONTAINER -->
+    <div id="toastContainer"></div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+      <!-- Footer grid -->
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <h2>Urban Threads</h2>
+          <p>Modern streetwear crafted for bold individuality.</p>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="cart.html">Cart</a>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+          <h3>Join Our Newsletter</h3>
+          <p>Get updates on exclusive drops.</p>
+
+          <form id="newsletterForm">
+            <input type="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Footer bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Urban Threads. All rights reserved.</p>
+      </div>
+
+    </footer>
+
+    
+    <!-- SCRIPTS -->
+    <script type="module" src="js/firebase.js"></script>
+    <script type="module" src="js/main.js"></script>
+    <script type="module" src="js/auth.js"></script>
+    <script type="module" src="js/cartCount.js"></script>
+    <script type="module" src="js/products.js"></script>
+    <script type="module" src="js/footer.js"></script>
+
+</body>
+
+</html>

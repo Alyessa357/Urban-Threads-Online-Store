@@ -1,0 +1,59 @@
+/* Modal hidden - default */
+.hidden {
+  display: none !important;
+}
+
+/* Sign up / Login modal pop up */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  color: black;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  text-align: center;
+  position: relative;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 14px;
+  background: #111;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.modal-content button:hover {
+  background: #906c4f;
+}
+
+.modal-content button:active {
+  transform: translateY(1px) scale(0.98);
+}
+
+/* Close modal */
+.close {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  cursor: pointer;
+  font-size: 22px;
+}

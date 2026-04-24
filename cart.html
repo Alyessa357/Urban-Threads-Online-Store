@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Threads | Cart</title>
+
+    <link rel="icon" href="assets/favicon.jpg">
+
+    <!-- MATERIAL ICONS -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- STYLESHEETS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR SECTION-->
+  <header class="navbar">
+
+    <!-- Logo -->
+    <div class="logo">
+      <a href="index.html">Urban Threads</a>
+    </div>
+
+    <!-- Navigation links -->
+    <nav>
+
+      <!-- Home -->
+      <a href="index.html">
+        <span class="nav-text">Home</span>
+        <i class="material-icons nav-icon">home</i>
+      </a>
+
+      <!-- Shop -->
+      <a href="shop.html">
+        <span class="nav-text">Shop</span>
+        <i class="material-icons nav-icon">shopping_basket</i>
+      </a>
+
+      <!-- User email will appear here -->
+      <span id="userEmail"></span>
+
+      <!-- Logout hidden by default -->
+      <a href="#" id="logoutBtn" class="hidden">
+        <span class="nav-text">Logout</span>
+        <i class="material-icons nav-icon">lock_open</i>
+      </a>
+
+      <!-- Cart -->
+      <a href="cart.html" id="cartLink">
+        <span class="nav-text">Cart (<span id="cartCount">0</span>)</span>
+        <i class="material-icons nav-icon">shopping_cart</i>
+      </a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- CART SECTION -->
+  <section class="cart-section">
+    <h1>Your Cart</h1>
+
+    <div id="cartContainer"></div>
+
+    <h2 id="cartTotal">Total: $0</h2>
+  </section>
+
+  
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toastContainer"></div>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <!-- Footer grid -->
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <h2>Urban Threads</h2>
+        <p>Modern streetwear crafted for bold individuality.</p>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="cart.html">Cart</a>
+      </div>
+
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <h3>Join Our Newsletter</h3>
+        <p>Get updates on exclusive drops.</p>
+
+        <form id="newsletterForm">
+          <input type="email" placeholder="Enter your email">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Footer bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 Urban Threads. All rights reserved.</p>
+    </div>
+
+  </footer>
+
+
+  <!-- SCRIPTS -->
+  <script type="module" src="js/firebase.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/cartCount.js"></script>
+  <script type="module" src="js/cart.js"></script>
+  <script type="module" src="js/footer.js"></script>
+
+</body>
+
+</html>
