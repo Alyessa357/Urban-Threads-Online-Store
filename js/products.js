@@ -107,7 +107,7 @@ filterButtons.forEach((button) => {
 });
 
 
-// LIVE SEARCH
+// LIVE SEARCH - SEARCH BAR
 searchInput.addEventListener("input", () => {
   applyFilters();
 });
@@ -142,6 +142,7 @@ async function addToCart(userId, productId) {
 
     const product = productSnap.data();
 
+    // Save the cart under each user’s document in Firestore
     const cartRef = doc(db, "users", userId, "cart", productId);
     const cartSnap = await getDoc(cartRef);
 
@@ -172,7 +173,7 @@ async function addToCart(userId, productId) {
 }
 
 
-// PRODUCT QUICK VIEW
+// PRODUCT QUICK VIEW MODAL
 function attachProductModal() {
   productsContainer.addEventListener("click", (e) => {
     const clickedImage = e.target.closest(".product-image");
